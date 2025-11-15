@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Ride - Krish Taxi</title>
+  <link rel="stylesheet" href="Booking.css">
+</head>
+<body>
+  <!-- Logo -->
+  <div class="logo">
+    <a href="index.html"><img src="assets/b1b3ffea-b42d-4e10-b234-dfc44db8d8e4.png" alt="Krish Taxi Logo"></a>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About Us</a>
+    <a href="booking.html" class="active">Booking</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Booking Section -->
+  <section class="booking-section">
+    <h2>Book Your Ride</h2>
+    <form class="booking-form" action="Booking.php" method="POST">
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="pickup">Pickup Location</label>
+        <input type="text" id="pickup" name="pickup" required>
+      </div>
+
+      <div class="form-group">
+        <label for="drop">Drop Location</label>
+        <input type="text" id="drop" name="drop" required>
+      </div>
+
+      <div class="form-group">
+        <label for="date">Pickup Date</label>
+        <input type="date" id="date" name="date" required>
+      </div>
+
+      <div class="form-group">
+        <label for="time">Pickup Time</label>
+        <input type="time" id="time" name="time" required>
+      </div>
+
+      <div class="form-group">
+        <label for="passengers">Number of Passengers</label>
+        <input type="number" id="passengers" name="passengers" min="1" max="10" required>
+      </div>
+
+      <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Krish Taxi. All rights reserved.</p>
+  </footer>
+</body>
+</html>

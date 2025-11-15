@@ -1,0 +1,160 @@
+/*** The new CSS Reset - version 1.2.0 (last updated 23.7.2021) ***/
+
+/* Remove all the styles of the "User-Agent-Stylesheet", except for the 'display' property */
+*:where(:not(iframe, canvas, img, svg, video):not(svg *)) {
+  all: unset;
+  display: revert;
+}
+
+/* Preferred box-sizing value */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/*
+  Remove list styles (bullets/numbers)
+  in case you use it with normalize.css
+*/
+ol, ul {
+  list-style: none;
+}
+
+/* For images to not be able to exceed their container */
+img {
+  max-width: 100%;
+}
+
+/* Removes spacing between cells in tables */
+table {
+  border-collapse: collapse;
+}
+
+/* Revert the 'white-space' property for textarea elements on Safari */
+textarea {
+  white-space: revert;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* ================= HEADER ================= */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px 40px;
+  border-bottom: 2px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header .logo img {
+  width: 180px;
+  height: auto;
+}
+
+/* Navigation */
+.site-header .main-nav {
+  background: none;
+  padding: 0;
+}
+
+.site-header .main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.site-header .main-nav ul li a {
+  text-decoration: none;
+  color: #233ba8;
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.site-header .main-nav ul li a:hover {
+  color: #ff6600;
+}
+
+/* Responsive Nav */
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .site-header .main-nav ul {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+}
+
+
+/* Bucket List Page */
+
+.page-header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #233ba8;
+  color: white;
+}
+
+.bucket-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+
+.bucket-card {
+  background: white;
+  border-radius: 12px;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.bucket-card:hover {
+  transform: scale(1.03);
+}
+
+.bucket-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.bucket-card h2 {
+  padding: 15px 15px 0 15px;
+  color: #233ba8;
+}
+
+.bucket-card p {
+  padding: 0 15px 20px 15px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Footer */
+footer {
+  background: #233ba8;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
